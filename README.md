@@ -15,12 +15,14 @@ Multilingual web platforms with Next.js, React, TypeScript and Node.js, from the
 | **[Laserbeni](https://www.castle-a.com/en/projects/laserbeni)** | Installable app for a laser hair-removal studio, with prices on an interactive 3D body. 3 languages. | Next.js, Sanity, Three.js |
 | **[École NDMC](https://www.castle-a.com/en/projects/ndmc)** | School website in Benin with online enrolment. 4 languages, also works offline. | Next.js, Framer Motion, PWA |
 | **[QuestPocket](https://www.castle-a.com/en/projects/questpocket)** | Launch site of an app in the making: play one day on the page with a chick made of 3D cubes. 3 languages, [open source](https://github.com/Castle-A/pocket-quest). | Next.js, TypeScript, Three.js |
+| **[Pi Finder](https://castle-a.github.io/pi_finder_cpp/)** | Finds your birthday in the first billion decimals of π, with its own computation in C++, and lets you explore all 47,847 days on a map. 3 languages, [open source](https://github.com/Castle-A/pi_finder_cpp). | C++17, WebAssembly, JavaScript |
 
-The source code of most of these projects is private. Each link opens a case study with screenshots, challenges and solutions.
+The source code of most of these projects is private. Most links open a case study with screenshots, challenges and solutions; Pi Finder opens the live page.
 
 ## Toolbox
 
 - **Front end:** Next.js, React, TypeScript, Tailwind CSS, Three.js, Framer Motion
+- **Algorithms and systems programming:** C++17, WebAssembly, CMake, multithreading
 - **Back end and data:** Node.js, REST APIs, Strapi, Supabase, Sanity, PostgreSQL
 - **Quality and delivery:** automated tests, GitHub Actions, Docker, Cloudflare Pages, Vercel, Netlify
 - **Security and systems:** server-side validation, security headers, Linux, networks and telecom
